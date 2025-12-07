@@ -1,0 +1,172 @@
+@font-face {
+    font-family: "YoungSerif";
+    src: url("fonts/DMSans-VariableFont_opsz,wght.ttf") format("truetype");
+    font-weight: 500;
+}   
+
+.wrapper {
+    min-height: 100%;
+	overflow: hidden; 
+    display: flex;
+}
+
+.team {
+    display: flex;
+    flex-direction: column;
+}
+
+.team__content {
+    flex: 1 1 auto;
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.team__size {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-sizing: border-box;
+    width: 816px;
+    margin: 0px 290px 0px 294px;
+}
+
+.people__row {
+    display: flex;
+}
+
+.team__title {
+    font-family: "DM Sans", "Arial", sans-serif;
+    font-weight: 700;
+    font-size: 42px;
+    color: #1E0E62;
+    line-height: 52px;
+    letter-spacing: -0.4px;
+    text-align: center;
+}
+
+.team__about {
+    font-family: "DM Sans", "Arial", sans-serif;
+    font-weight: 500;
+    font-size: 22px;
+    line-height: 32px;
+    letter-spacing: 0px;
+    text-align: center;
+    color: #15143966;
+    width: 816px;
+}
+
+.team__buttom {
+    font-family: "DM Sans", "Arial", sans-serif;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 26px;
+    letter-spacing: 0px;
+    text-align: center;
+    vertical-align: center;
+    color: #1E0E62;
+    border: 2px solid #EBEAED;
+    border-radius: 100px;
+    padding: 12px 34px;
+    margin: 47.2px 0px 76.8px 0px;
+}
+
+.people__name {
+    font-family: "DM Sans", "Arial", sans-serif;
+    font-weight: 500;
+    font-size: 22px;
+    line-height: 32px;
+    letter-spacing: 0px;
+    text-align: center;
+    color: #1E0E62;
+    margin: 28.8px 0px 16.2px 0px;
+}
+
+.people__job {
+    font-family: "DM Sans", "Arial", sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 26px;
+    letter-spacing: 2px;
+    text-align: center;
+    text-transform: uppercase;
+    color: #15143966;
+    margin-bottom: 35px;
+}
+
+.people__img {
+    margin-top: 50px;
+}
+
+header,
+footer {
+    height: 100px;
+}
+
+.people__row {
+    display: flex;
+    justify-content: space-between;
+    margin: 0px 115px;
+}
+
+
+.people__info { 
+    display: flex;
+    width: 370px;
+    height: 370px;
+}
+
+.people__item { 
+    display: flex;
+    flex-direction: column;
+    border: 2px solid #EBEAED;
+    border-radius: 10px;
+}
+
+.people__content {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    flex: 1 1 auto;
+}
+
+img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    align-items: center;
+}
+
+.people__footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-top: 2px solid #EBEAED;
+    color: #15143966;
+    width: 370px;
+    height: 60.5px;
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 38px;
+    letter-spacing: 0px;
+    text-align: center;
+}
+
+.people__footer i {
+    display: flex;
+    flex: 1;
+    border-right: 2px solid #EBEAED;
+    height: 60.5px;
+    align-items: center;
+    justify-content: center;
+    line-height: 0;
+    margin-top: -2px; /* я все думала, как выровнять эти символы и мне кажется это костыль жоский, есть ли способ проще?*/
+}
+
+.people__footer i:last-child {
+    border-right: none;
+}
+
